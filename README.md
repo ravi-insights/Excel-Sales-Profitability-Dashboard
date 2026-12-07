@@ -4,6 +4,9 @@
 An interactive Excel dashboard built to analyze sales performance, revenue, and profitability across different regions, countries, products, and sales channels.
 
 The project uses Pivot Tables, Pivot Charts, KPI calculations, and interactive Slicers to transform raw sales data into meaningful business insights.
+## Dashboard Preview
+
+![Excel Sales Dashboard](Sales_Dashboard.png)
 
 ## Key Performance Indicators (KPIs)
 - **Total Revenue:** 645,223.18
